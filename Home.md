@@ -18,18 +18,17 @@ Préconisations lors de l’installation
 # Navigation en trois étapes
 
 
-Step 1: select one of the a category of resources described in the portal
+## Step 1: select one of the a category of resources described in the portal
 
 ![step 1](http://mdst-macroes.ird.fr/documentation/RDFization_Foaf_Biblio/step1.png)
 
-Step 2:  select an instance of a resource category
+## Step 2:  select an instance of a resource category
 
 
 ![step 2](http://mdst-macroes.ird.fr/documentation/RDFization_Foaf_Biblio/step2.png)
 
 
-
-Step 3: consult the metadata of an instance of a resource category
+## Step 3: consult the metadata of an instance of a resource category
 
 ![step 3](http://mdst-macroes.ird.fr/documentation/RDFization_Foaf_Biblio/step3.png)
 
