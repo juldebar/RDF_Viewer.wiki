@@ -39,12 +39,12 @@ Préconisations lors de l’installation
 Le répertoire ”Category” contient les fichiers suivants:
 * Niveau 1: **homeCategory.jsp** qui liste toutes les catégories de ressources (les tuiles de la page d’accueil: bases de données, images, personnes…). Quand on rajoute une catégorie on doit faire le lien dans ce fichier avec les fichiers listés ci-dessous pour que le clic soit effectif (passer au niveau 2). Ce fichier utilise la fonction **loadCategory(typeRessource, endpointLocation)** du fichier “**function.js**” qui switche (avec un **case**) sur le type de ressource à afficher pour compléter la requête SPARQL qui synthétise l’info sur les instances de cette catégorie au niveau 2
 * Niveau 2: à ce stade on va trouver autant de fichiers que de catégories de ressources. Chaque fichier contient la liste des instances (liste d’URIs) relatives à cette catégorie de resssources. Chaque fichier utilise la même fonction loadIndividualData(typeRessource, URI, endpointLocation) qui switche sur le type de ressource pour compléter la requête SPARQL qui correspond au type de resssource. Exemples de fichiers
-* * bddCategory: 
-* * pictureCategory:
-* * indicatorCategory:
-* * publicationCategory:
-* * atlasCategory….
-Le répertoire IndividualData (Niveau 3): l’URI de chaque instance listée dans le fichier du niveau 2 sert à adapter un template de requête SPARQL qui va permettre de charger tout ou partie des triplets relatifs à cet URI (vue individu détaillée):
+** **bddCategory**: 
+** **pictureCategory**:
+** indicatorCategory:
+** **publicationCategory**:
+** **atlasCategory**:
+* Le répertoire IndividualData (Niveau 3): l’URI de chaque instance listée dans le fichier du niveau 2 sert à adapter un template de requête SPARQL qui va permettre de charger tout ou partie des triplets relatifs à cet URI (vue individu détaillée):
 bddIndividualData.jsp:
 pictureIndividualData.jsp
 indicatorIndividualData.jsp
