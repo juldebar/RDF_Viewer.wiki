@@ -1,6 +1,6 @@
 Client Web data.ecoscope.org
 
-Installation
+# Installation
 
 Les codes sont disponibles sur le dépôt SVN:
 https://svn.mpl.ird.fr/umreme-ecoscope/dataEcoscope/dataEcoscope/ 
@@ -15,7 +15,7 @@ http://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/jquery-l-his
 Préconisations lors de l’installation
 
 
-Navigation en trois étapes
+# Navigation en trois étapes
 
 
 Step 1: select one of the a category of resources described in the portal
@@ -33,5 +33,5 @@ Step 3: consult the metadata of an instance of a resource category
 
 ![step 3](http://mdst-macroes.ird.fr/documentation/RDFization_Foaf_Biblio/step3.png)
 
-Organisation du projet
+# Organisation du projet
 
