@@ -17,6 +17,7 @@ Préconisations lors de l’installation
 
 # Navigation en trois étapes
 
+Une fois le war déployé, l'application aura la forme décrite ci-dessous.
 
 ## Step 1: select one of the a category of resources described in the portal
 
